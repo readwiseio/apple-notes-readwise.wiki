@@ -1,4 +1,4 @@
-NOTE: This documentation serves as a placeholder until the official version is created.
+**NOTE: This documentation serves as a placeholder until the official version is created.**
 
 Readwise supports export to popular note-taking apps like Notion, Evernote, and Obsidian, now Apple Notes!
 
